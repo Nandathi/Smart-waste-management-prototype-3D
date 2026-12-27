@@ -1,1 +1,0 @@
-# Smart-waste-management-prototype-3D
